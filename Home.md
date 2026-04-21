@@ -1,7 +1,7 @@
-                                                       SYNTHEIA - AI-Powered Learning Navigator
+#                                                       SYNTHEIA - AI-Powered Learning Navigator
 
 
---> TEAM:
+**TEAM**
 
 | Name | GitHub Handle |
 |---|---|
@@ -12,13 +12,13 @@
 Faculty Name: Yogesh Jadhav
 
 
---> PROJECT OVERVIEW:
+## PROJECT OVERVIEW:
 
-1.1 What is Syntheia?
+### 1.1 What is Syntheia?
 
 Syntheia is a full-stack web application that generates personalized, AI-structured learning plans for programming topics. A user answers a short onboarding questionnaire (topic, skill level, daily availability), and the system automatically creates a day-by-day learning curriculum. The platform then tracks the user's progress through a visual calendar, conducts quizzes at the end of each day, provides an AI chat tutor, and intelligently reschedules missed days.
 
-1.2 Problem Statement
+### 1.2 Problem Statement
 
 Self-directed learners often struggle to:
 - Know where to start and in what order to learn topics
@@ -28,7 +28,7 @@ Self-directed learners often struggle to:
 
 Syntheia solves all four: it plans, tracks, tests, and tutors — all in one place.
 
-1.3 Core Objectives
+### 1.3 Core Objectives
  1. Generate a structured, topic-sequenced learning plan using AI
  2. Provide a visual calendar interface to track daily progress
  3. Gate day completion behind a short topic quiz to ensure genuine learning
@@ -36,7 +36,7 @@ Syntheia solves all four: it plans, tracks, tests, and tutors — all in one pla
  5. Provide an AI tutor chat assistant aware of the user's current plan and topic
  6. Persist all data to cloud (Supabase) with local-first offline fallback 
 
-1.4 Key Features
+### 1.4 Key Features
 
  1. AI Plan Generation — Deterministic, structured day-by-day curriculum tailored to topic, level, and pace
  2. Visual Calendar — Weekly grid view showing completed, missed, locked, and pending days
@@ -46,13 +46,13 @@ Syntheia solves all four: it plans, tracks, tests, and tutors — all in one pla
  6. Progress Tracking — Completion ring, streak counter, and milestone markers
  7. Cloud + Offline Sync — Supabase cloud storage with localStorage fallback for zero-latency load
 
---> INTRODUCTION:
+## INTRODUCTION:
 
-2.1 Background
+### 2.1 Background
 
 The rise of online learning platforms has made programming education more accessible than ever. However, most platforms provide raw content — tutorials, videos, and exercises — without helping the learner understand what to study, when to study it, or whether they actually understood it. Learners are left to figure out structure, sequencing, and accountability on their own.
 
-2.2 Motivation
+### 2.2 Motivation
 
 Self-directed online learning has a well-documented completion problem. Learners often:
 Start a topic without a clear roadmap, leading to gaps and confusion
@@ -62,7 +62,7 @@ Context-switch constantly between learning material, notes, and help forums
 
 The motivation for Syntheia was to build a single, cohesive platform that removes every one of these friction points — not by adding more content, but by adding structure, accountability, and intelligence around the learning process.
 
-2.3 Existing Systems
+### 2.3 Existing Systems
 
 Several platforms partially address this problem:
 
@@ -73,14 +73,14 @@ Several platforms partially address this problem:
 | *LeetCode* | Practice problems | No structured learning path |
 | *ChatGPT / Gemini* | Can answer questions on any topic | No memory of user's progress or plan |
 
-2.4 Limitations of Existing Systems
+### 2.4 Limitations of Existing Systems
 
 No personalization: Courses are one-size-fits-all — same content for a beginner and an intermediate learner.
 No adaptive scheduling: If a learner falls behind, platforms don't restructure the plan around their reality.
 No comprehension gating: Learners can mark modules complete without demonstrating understanding.
 Tool fragmentation: Learning material, note-taking, doubt resolution, and progress tracking are all separate tools.
 
-2.5 Proposed Solution
+### 2.5 Proposed Solution
 
 Syntheia integrates four pillars into a single application:
 
@@ -91,9 +91,9 @@ Tutor — A floating AI chat assistant is available at all times, pre-loaded wit
 
 All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for instant offline load.
 
---> OBJECTIVES AND SCOPE:
+## OBJECTIVES AND SCOPE:
 
-3.1 Project Objectives
+### 3.1 Project Objectives
 
 1. Personalized Plan Generation — Generate a structured, topic-sequenced learning plan based on the user's chosen subject, skill level (beginner / intermediate / advanced), and daily study pace (slow / medium / fast)
 2. Visual Progress Tracking — Provide a weekly calendar interface that clearly displays each day's status: completed, pending, missed, or locked
@@ -102,9 +102,9 @@ All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for 
 5. Contextual AI Tutoring — Provide an AI chat assistant that is pre-loaded with the user's current plan, active day, and topic so responses are always relevant
 6. Reliable Data Persistence — Sync all plan data to Supabase cloud storage while maintaining a localStorage cache for zero-latency offline loads
 
-3.2 Scope of the Project
+### 3.2 Scope of the Project
 
--> IN SCOPE:
+IN SCOPE:
 
 1. User authentication (signup / login via Supabase Auth)
 2. Onboarding flow to capture topic, level, and pace
@@ -116,7 +116,7 @@ All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for 
 8. Progress screen with completion metrics and streak tracking
 9. Full deployment on Vercel (frontend + Python serverless backend)
 
--> OUT OF SCOPE(CURRENT VERSION):
+**OUT OF SCOPE(CURRENT VERSION):**
 
 1. Mobile-responsive design (desktop-first)
 2. Additional learning modules beyond Python
@@ -124,14 +124,14 @@ All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for 
 4. Email or push notifications
 5. Offline quiz capability
 
-3.3 Applications and Use Cases
+### 3.3 Applications and Use Cases
 
 1. Students learning to code who want a structured plan rather than unguided tutorials
 2. Bootcamp prep — someone preparing for a coding bootcamp who needs to cover Python fundamentals in a fixed number of weeks
 3. Returning learners who previously started and abandoned a course and need a forgiving, reschedulable plan
 4. Self-paced professionals who have limited time per day and need a plan that fits around their schedule
 
-3.4 Expected Outcomes
+### 3.4 Expected Outcomes
 
 1. A fully functional web application accessible at a public URL
 2. A personalized Python learning plan generated in under 3 seconds
@@ -139,9 +139,9 @@ All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for 
 4. Seamless plan recovery when days are missed, with no content lost
 5. An AI tutor that gives contextually accurate answers based on the user's current study topic
 
---> SYSTEM ARCHITECTURE:
+## SYSTEM ARCHITECTURE:
 
-4.1 Architecture Diagram
+### 4.1 Architecture Diagram
 
 ┌─────────────────────────────────────────────────────────┐
 │                        USER BROWSER                     │
@@ -176,14 +176,14 @@ All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for 
 │ + RLS policies         │     │ - Tutor chat responses       │
 └──────────────────────────┘     └──────────────────────────────┘
 
-4.2 Architecture Overview
+### 4.2 Architecture Overview
 
 Syntheia is deployed as a flat monorepo on Vercel, serving both the React frontend (as a static CDN build) and the Python FastAPI backend (as a serverless function at /api/*). There is no dedicated server — the backend runs statelessly on demand.
 The frontend is a Single Page Application (SPA) managed entirely through React state. All navigation is state-driven — there is no URL routing. The global AppContext holds the current screen, authenticated user, active learning plan, and progress data.
 
 The backend exposes a versioned REST API (/api/v1/). Its three main responsibilities are plan management (CRUD against Supabase), quiz generation (calling Gemini), and AI tutoring (calling Gemini with plan context injected into the system prompt).
 
-4.3 Data Flow: Plan Generation
+### 4.3 Data Flow: Plan Generation
 
 1. User completes onboarding — selects topic (python), level (beginner), pace (slow)
 2. Frontend sends POST /api/v1/learning-paths/ with user_id, module_id, level, pace
@@ -192,7 +192,7 @@ The backend exposes a versioned REST API (/api/v1/). Its three main responsibili
 5. Plan returned to frontend → saved to localStorage and React state
 6. User lands on Dashboard → Calendar view
 
-4.4 Data Flow: Day Completion
+### 4.4 Data Flow: Day Completion
 
 1. User opens a day in the Calendar → clicks "Complete Module"
 2. QuizModal opens — frontend calls GET /api/v1/quiz/questions?topics=...
@@ -202,7 +202,7 @@ The backend exposes a versioned REST API (/api/v1/). Its three main responsibili
 6. Backend marks day completed → updates Supabase → returns updated plan
 7. Frontend dispatches SET_PLAN → updates state + localStorage
 
-4.5 Data Flow: Rescheduling
+### 4.5 Data Flow: Rescheduling
 
 1. User navigates to the Reschedule screen and selects a mode:
   * Shift Forward: inserts N "Rest / Buffer Day" tasks before the first pending day → all content days shift forward
@@ -212,7 +212,7 @@ The backend exposes a versioned REST API (/api/v1/). Its three main responsibili
 4.Updated plan saved to Supabase and returned
 5.Frontend dispatches SET_PLAN → Calendar reflects the new layout
 
---> TECHNOLOGIES USED: 
+### TECHNOLOGIES USED: 
 
 5.1 Programming Languages
 
@@ -221,7 +221,7 @@ Python 3.11 — Backend (FastAPI serverless)
 SQL — Supabase/PostgreSQL schema and RLS policies
 JSON — API request/response format; JSONB for plan storage in DB
 
-5.2 Frontend
+### 5.2 Frontend
 
 | Technology | Version | Purpose |
 |------------|---------|---------|
@@ -231,7 +231,7 @@ JSON — API request/response format; JSONB for plan storage in DB
 | Supabase JS Client | 2 | Browser-side authentication and database queries |
 | Vanilla CSS | — | All styling (no utility framework) |
 
-5.3 Backend 
+### 5.3 Backend 
 
 | Technology | Version | Purpose |
 |------------|---------|---------|
@@ -241,7 +241,7 @@ JSON — API request/response format; JSONB for plan storage in DB
 | Supabase Python Client | 2.4 | Server-side database operations |
 | uvicorn | 0.27 | ASGI server |
 
-5.4 Database and Authentication
+### 5.4 Database and Authentication
 
 | Technology | Purpose |
 |------------|---------|
@@ -250,7 +250,7 @@ JSON — API request/response format; JSONB for plan storage in DB
 | Row Level Security (RLS) | Users can only access their own rows — enforced at database level |
 | localStorage | Client-side offline fallback (plan cached locally for instant load) |
 
-5.5 AI
+### 5.5 AI
 
 | Technology | Purpose |
 |------------|---------|
@@ -259,7 +259,7 @@ JSON — API request/response format; JSONB for plan storage in DB
 | gemini-1.5-flash-8b | Primary model (high quota, fast response) |
 | Fallback Chain | gemini-1.5-flash-8b → gemini-1.5-flash → gemini-pro on 429 rate-limit errors |
 
-5.6 Deployment and Tools
+### 5.6 Deployment and Tools
 
 | Service / Tool | Purpose |
 |----------------|---------|
@@ -270,18 +270,18 @@ JSON — API request/response format; JSONB for plan storage in DB
 | npm | Frontend package management |
 | pip | Python dependency management |
 
---> METHODOLOGY:
+## METHODOLOGY:
 
 Step-by-Step System Workflow:-
 
-6.1 User Onboarding
+### 6.1 User Onboarding
 The user signs up (email + password via Supabase Auth) and is guided through a short questionnaire:
 
 * Which topic to learn (e.g., Python)
 * Their current skill level (Beginner / Intermediate / Advanced)
 * Their daily study availability (Slow / Medium / Fast pace)
 
-6.2 Plan Generation
+### 6.2 Plan Generation
 The backend LearningPlanner reads the selected module's topic curriculum and slices it into days using the pacing rules below. This process is deterministic (no AI), making it fast, consistent, and free.
 
 Pacing Rules (topics per day / estimated minutes):
@@ -294,17 +294,17 @@ Pacing Rules (topics per day / estimated minutes):
 
 The output is a LearningPath object containing an array of DailyTask objects, each with topic IDs, topic names, estimated time, and status (pending by default).
 
-6.3 Plan Saved and Displayed
+### 6.3 Plan Saved and Displayed
 The generated plan is saved to Supabase and returned to the frontend. It is cached in localStorage for instant future loads. The user is taken to the Dashboard and Calendar view.
 
-6.4 Daily Study Loop
+### 6.4 Daily Study Loop
 Each day, the user:
 
  * Opens the calendar and selects the current day
  * Reviews the topics and estimated time in the detail panel
  * Clicks "Complete Module" when ready
 
-6.5 Quiz Gating
+### 6.5 Quiz Gating
 Before a day is marked complete, the user must pass a quiz:
 
  * Frontend calls GET /api/v1/quiz/questions?topics=Variables,Loops
@@ -316,7 +316,7 @@ Before a day is marked complete, the user must pass a quiz:
 
 Buffer and Rest days skip the quiz — a simple "Skip Rest Day" button is shown instead.
 
-6.6 Rescheduling (When Days Are Missed)
+### 6.6 Rescheduling (When Days Are Missed)
 Two rescheduling modes are available from the Reschedule screen:
 Shift Forward (for planned breaks):
 
@@ -333,12 +333,12 @@ Shift Forward (for planned breaks):
  * Topic sequence is fully preserved
  * Best for: "I genuinely skipped Day 3 and still want to learn that topic"
 
-6.7 AI Tutor
+### 6.7 AI Tutor
 A floating ⚡ button is accessible from any screen. Clicking it opens a chat panel. The backend injects the user's current plan, active day, and topics into the Gemini system prompt, making the tutor context-aware.
 
-ALGORITHMS USED
+## ALGORITHMS USED
 
-6.7.1 Plan Generation Algorithm:
+### 6.7.1 Plan Generation Algorithm:
 
 Input: module_id, level, pace
 
@@ -359,14 +359,14 @@ Input: module_id, level, pace
    total_days = len(tasks)
 )
 
-Calendar Date Calculation
+### Calendar Date Calculation
 
 Day dates are computed as: start_date + array_index (not day_number). This is why inserting physical buffer task objects into the array is what shifts all subsequent dates forward — it is a deliberate design choice that makes the Shift Forward rescheduler work correctly.
 Day Lock Logic.
 
 A day is locked if the immediately preceding day has status pending or in_progress. Days with status missed are treated as passed — they do not block subsequent days from unlocking.
 
-6.8 FLOWCHARTS
+### 6.8 FLOWCHARTS
 
 6.8.1 Plan Generation Flow
 
@@ -414,13 +414,13 @@ User answers → POST /quiz/submit
              ▼
            Show retry message
 
---> IMPLEMENTATION:
+### IMPLEMENTATION:
 
 *Repository*
-GitHub: https://github.com/Yash3464/Syntheia
-Live App: https://syntheia-deploy.vercel.app/
+GitHub: [Syntheia Repository Link](https://github.com/Yash3464/Syntheia)
+Live App: [Syntheia website link](https://syntheia-deploy.vercel.app/)
 
-Project Setup 
+### Project Setup 
 
 # 1. Clone the repository
 git clone https://github.com/Yash3464/Syntheia.git
@@ -449,7 +449,7 @@ npm run dev
 # 7. Run backend in a separate terminal (http://localhost:8000)
 npm run backend
 
-Code Structure
+**Code Structure**
 
 / (repo root - flat monorepo)
 ├── src/                           ← React frontend source
@@ -500,7 +500,7 @@ Vercel Routing Configuration
 
 All /api/* requests are routed to the Python serverless function. Everything else is served from the Vite static build.
 
-Key Code Snippets
+**Key Code Snippets**
 
 PACING_RULES = {
     "beginner":     {"slow": (1, 60),  "medium": (2, 90),  "fast": (3, 120)},
@@ -542,7 +542,7 @@ def shift_forward(self, plan: LearningPath, shift_days: int) -> LearningPath:
         new_tasks[i] = task
     return plan.model_copy(update={"daily_tasks": new_tasks, "total_days": len(new_tasks)})
 
-AI Tutor Context Injection (chat.py)
+**AI Tutor Context Injection (chat.py)**
 
 system_prompt = f"""
 You are Syntheia's AI tutor. The user is currently studying:
@@ -572,7 +572,7 @@ Required Environment Variables (Vercel)
 | SUPABASE_SERVICE_ROLE_KEY | All | Server-side admin key |
 | VITE_SUPABASE_URL | Production + Preview | Baked into frontend at build time |
 | VITE_SUPABASE_ANON_KEY | Production + Preview | Baked into frontend at build time |
-| GEMINI_API_KEY | All | Google AI API key |
+| GROQ_API_KEY | All | GROQ AI API key |
 
 *_Note:* VITE_ prefixed variables are baked into the frontend bundle at build time. They must be set in Vercel for both Production and Preview environments separately — they are not available at runtime._
 
@@ -606,7 +606,7 @@ Base URL: https://syntheia-deploy.vercel.app/api/v1
 | GET | /learning-paths/{plan_id}/progress | Get progress summary |
 | POST | /learning-paths/{plan_id}/days/{day_number}/complete | Mark a day completed |
 
---> RESULTS: 
+**RESULTS: **
 
 Results
 Live Application
@@ -616,38 +616,38 @@ https://syntheia-deploy.vercel.app/
 
 Key Outputs
 
-Plan Generation
+**Plan Generation**
 
  * A complete day-by-day Python learning plan is generated in under 3 seconds
  * Plans are personalized by level and pace:
  * A beginner on slow pace receives 1 topic per day (~60 min/day)
  * An advanced learner on fast pace receives 3 topics per day (~180 min/day)
 
-Quiz System
+**Quiz System**
 
 * Gemini generates 3 MCQ questions per day completion, specific to that day's exact topics
 * Questions are contextually accurate — quiz for "Variables & Data Types" is distinct from "Recursion & Decorators"
 * Pass/fail feedback is immediate
 
-Calendar View
+**Calendar View**
 
  * Weekly grid accurately reflects plan state for all day types: completed, pending, missed, locked
  * Rescheduling (Shift Forward) correctly inserts buffer days and visually shifts all subsequent dates
  * Requeue Missed correctly appends cloned days to end of plan and increases total day count
 
-AI Tutor
+**AI Tutor**
 
  * Context-aware responses — when asked "explain this", the tutor knows the user's current topic and plan stage
  * Gemini model fallback chain handles rate limits gracefully without crashing the UI
 
-Observations
+**Observations**
 
  * Removing the google-generativeai SDK (gRPC-heavy) in favour of direct REST calls via httpx reduced the Vercel serverless bundle from ~250MB (over the    Lambda limit) to ~30MB
  * Using localStorage as a local cache eliminates the perceived loading time — the plan renders instantly from cache while Supabase sync happens in the  background
  * status=missed treated as "passed" for lock logic was a critical design decision — without it, a single missed day would permanently block all subsequent days
  * Pydantic v2's immutability requirement (fixed by model_copy(update={...})) was the root cause of two separate bugs: total_days not updating on requeue, and plan mutations not persisting
 
-Performance Metrics
+**Performance Metrics**
 
 | Operation | Result |
 |----------|--------|
@@ -675,7 +675,7 @@ Example DailyTask Object (from daily_tasks JSONB):
 
 Status Values: pending | in_progress | completed | missed
 
---> CHALLENGES AND LIMITATIONS:
+## CHALLENGES AND LIMITATIONS:
 
 Challenges Faced During Development
 
@@ -690,7 +690,7 @@ Challenges Faced During Development
 | 7 | total_days not increasing after Requeue Missed | Same Pydantic v2 mutation issue — the plan object was not actually being updated | Resolved by applying the model_copy fix consistently across the rescheduler |
 | 8 | Gemini API 429 rate limit errors crashing the quiz | Free tier Gemini quota is low; rapid quiz attempts hit the limit | Implemented a model fallback chain: gemini-1.5-flash-8b → gemini-1.5-flash → gemini-pro with graceful error messaging |
 
-Limitations of the Current System
+### Limitations of the Current System
 
  * Single learning module — Only Python is implemented. Web Development, DSA, Data Science, and SQL are planned but not yet available.
  * Desktop-first design — The UI is not optimised for mobile or tablet viewports.
@@ -699,10 +699,8 @@ Limitations of the Current System
  * No collaborative features — Plans are individual; there is no way to share a plan or study with teammates.
  * No spaced repetition — Quiz topics are not revisited based on previous performance; each day's quiz is independent.
 
---> FUTURE SCOPE:
+## FUTURE SCOPE:
 
-Future Scope
-Planned Improvements
 More Learning Modules
 
  * Web Development (HTML, CSS, JavaScript, React)
@@ -726,7 +724,7 @@ Each module would follow the same level × pace curriculum system already in pla
   Gemini Billing Integration
  * Enable paid Gemini API access to remove free-tier quota restrictions, ensuring the AI Tutor and quiz features are always available without rate limit degradation.
   AI-Generated Plan (vs Deterministic)
- * Optionally use Gemini to generate a fully custom curriculum from any free-text learning goal (e.g., "I want to build a REST API in 2 weeks"), not just pre-defined modules.
+ * Optionally use groq to generate a fully custom curriculum from any free-text learning goal (e.g., "I want to build a REST API in 2 weeks"), not just pre-defined modules.
 
 Research Opportunities
 
@@ -734,9 +732,8 @@ Research Opportunities
  * Learning style detection — Infer the user's learning style from interaction patterns and adapt content format accordingly
  * NLP-based doubt analysis — Cluster common tutor questions to identify which topics most learners find confusing, feeding insights back into the curriculum
 
---> CONCLUSION:
+### CONCLUSION:
 
-Summary of Work
 
 Syntheia is a full-stack AI-powered learning platform built to solve a specific, well-defined problem: self-directed learners lack structure, accountability, and immediate support. The project delivers all four pillars — Plan, Track, Test, and Tutor — in a single cohesive web application.
 
@@ -744,7 +741,7 @@ The system generates a personalized day-by-day Python learning plan deterministi
 
 The application is fully deployed at https://syntheia-deploy.vercel.app/ as a flat monorepo on Vercel, with a React + Vite frontend, a FastAPI Python serverless backend, Supabase for authentication and cloud storage, and Google Gemini for AI features.
 
-Key Learnings
+**Key Learnings**
 
  * Serverless bundle size is a real constraint. Removing the google-generativeai SDK and switching to direct REST calls was a non-obvious fix that reduced the bundle from 250 MB (over the limit) to 30 MB. Always audit dependencies before deploying to serverless platforms.
  * Framework mutations can be silent bugs. Pydantic v2's immutability caused two separate production bugs that were difficult to trace. Understanding the mutation model of your libraries upfront avoids these.
@@ -757,7 +754,7 @@ Syntheia successfully demonstrates that a small team can build a polished, produ
 
 The project is live, functional, and ready for real users.
 
---> REFERENCES:
+**REFERENCES**:
 
 Frameworks and Libraries
 
@@ -774,7 +771,7 @@ Platform and Services Documentation
  * Supabase Docs — https://supabase.com/docs
  * Supabase Auth — https://supabase.com/docs/guides/auth
  * Supabase Row Level Security — https://supabase.com/docs/guides/auth/row-level-security
- * Google Gemini API — https://ai.google.dev/gemini-api/docs
+ * Groq API — https://console.groq.com/keys
  * Vercel Deployment Docs — https://vercel.com/docs
  * Vercel Python Serverless Functions — https://vercel.com/docs/functions/runtimes/python
  * Vercel Environment Variables — https://vercel.com/docs/projects/environment-variables
@@ -788,4 +785,3 @@ Additional Resources
 
  * Pydantic v2 Migration Guide (for .model_copy()) — https://docs.pydantic.dev/latest/migration
  * Vite Environment Variables Guide — https://vitejs.dev/guide/env-and-mode
- * Google AI Studio (for API key and quota management) — https://aistudio.google.com/
