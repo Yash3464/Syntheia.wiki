@@ -1,4 +1,4 @@
-                              SYNTHEIA - AI-Powered Learning Navigator
+                        SYNTHEIA - AI-Powered Learning Navigator
 
 
 --> TEAM
