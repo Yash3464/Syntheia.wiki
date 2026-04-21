@@ -15,19 +15,13 @@ The motivation for Syntheia was to build a single, cohesive platform that remove
 --> EXISTING SYSTEMS
 
 Several platforms partially address this problem:
-
-┌────────────────────┬──────────────────────────────────────┬──────────────────────────────────────────────┐
-│ Platform           │ What it does                        │ What it lacks                               │
-├────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────┤
-│ Coursera / Udemy   │ Structured course with video        │ No personalization; fixed curriculum        │
-│                    │ content                             │                                              │
-├────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────┤
-│ Roadmap.sh         │ Visual topic roadmaps               │ No scheduling, tracking, or quizzes         │
-├────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────┤
-│ LeetCode           │ Practice problems                   │ No structured learning path                │
-├────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────┤
-│ ChatGPT / Gemini   │ Can answer questions on any topic   │ No memory of user's progress or plan       │
-└────────────────────┴──────────────────────────────────────┴──────────────────────────────────────────────┘
+___________________________________________________________________________________________________
+| Platform         |      What it does                     | What it lacks                        |
+|----------        | --------------                        |---------------                       |
+| Coursera / Udemy | Structured courses with video content | No personalization; fixed curriculum |
+| Roadmap.sh       | Visual topic roadmaps                 | No scheduling, tracking, or quizzes  |
+| LeetCode         | Practice problems                     | No structured learning path          |
+| ChatGPT / Gemini | Can answer questions on any topic     | No memory of user's progress or plan |
 
 --> Limitations of Existing Systems
 
