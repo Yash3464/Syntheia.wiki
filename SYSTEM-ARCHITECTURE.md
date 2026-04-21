@@ -2,38 +2,8 @@
 
 ### 4.1 Architecture Diagram
 
-┌─────────────────────────────────────────────────────────┐
-│                        USER BROWSER                     │
-│ React SPA (Vite build - served from Vercel CDN)         │
-│                                                         │
-│ AppContext (Global State)                               │
-│ ├── screen (current page)                               │
-│ ├── user (Supabase auth user)                           │
-│ ├── activePlan (LearningPath object)                    │
-│ └── progress                                            │
-└─────────────────────────────────────────────────────────┘
-                        │
-                        │ HTTPS requests to /api/*
-                        ▼
+<img width="1242" height="1054" alt="image" src="https://github.com/user-attachments/assets/b5f857d5-2881-41df-9004-2a18ee38e9d5" />
 
-┌──────────────────────────────────────────────────────────────┐
-│            VERCEL SERVERLESS (api/index.py)                │
-│ FastAPI application                                        │
-│                                                            │
-│ Routes:                                                    │
-│ ├── /api/v1/quiz/*              Quiz generation            │
-│ ├── /api/v1/chat/tutor          AI tutor chat             │
-│ └── /api/v1/learning-paths/*    Plan CRUD                 │
-└──────────────────────────────────────────────────────────────┘
-             │                                │
-             ▼                                ▼
-
-┌──────────────────────────┐     ┌──────────────────────────────┐
-│        Supabase         │     │      Google Gemini API       │
-│ PostgreSQL DB          │     │      (REST via httpx)        │
-│ + Auth                 │     │ - Quiz generation            │
-│ + RLS policies         │     │ - Tutor chat responses       │
-└──────────────────────────┘     └──────────────────────────────┘
 
 ### 4.2 Architecture Overview
 
