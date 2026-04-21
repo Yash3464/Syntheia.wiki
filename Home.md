@@ -38,10 +38,10 @@ Syntheia solves all four: it plans, tracks, tests, and tutors — all in one pla
 
 1.4 Key Features
 
--> AI Plan Generation — Deterministic, structured day-by-day curriculum tailored to topic, level, and pace
--> Visual Calendar — Weekly grid view showing completed, missed, locked, and pending days
--> Quiz-Gated Completion — Gemini-powered MCQs must be passed before the next day unlocks
--> Smart Reschedule — Shift Forward (insert buffer days) or Requeue Missed (move content to end of plan)
--> AI Tutor — Context-aware floating chat assistant powered by Google Gemini
--> Progress Tracking — Completion ring, streak counter, and milestone markers
--> Cloud + Offline Sync — Supabase cloud storage with localStorage fallback for zero-latency load
+ 1. AI Plan Generation — Deterministic, structured day-by-day curriculum tailored to topic, level, and pace
+ 2. Visual Calendar — Weekly grid view showing completed, missed, locked, and pending days
+ 3. Quiz-Gated Completion — Gemini-powered MCQs must be passed before the next day unlocks
+ 4. Smart Reschedule — Shift Forward (insert buffer days) or Requeue Missed (move content to end of plan)
+ 5. AI Tutor — Context-aware floating chat assistant powered by Google Gemini
+ 6. Progress Tracking — Completion ring, streak counter, and milestone markers
+ 7. Cloud + Offline Sync — Supabase cloud storage with localStorage fallback for zero-latency load
