@@ -1,5 +1,3 @@
-## FUTURE SCOPE:
-
 More Learning Modules
 
  * Web Development (HTML, CSS, JavaScript, React)
