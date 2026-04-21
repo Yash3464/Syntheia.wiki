@@ -1,4 +1,4 @@
-## Overview
+### Overview
 
 This page surveys recent academic research and existing tools relevant to Syntheia's core features: AI-driven personalized learning, adaptive scheduling, quiz-gated assessment, and LLM-powered tutoring.
 
