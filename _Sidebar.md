@@ -14,9 +14,9 @@
 7. [Implementation]
 8. [Results & Output]
 9. [Challenges & Limitations]
-10.[Future Scope]
-11.[Conclusion]
-12.[References]
+10. [Future Scope]
+11. [Conclusion]
+12. [References]
 
 ---
 
