@@ -1,4 +1,3 @@
-**RESULTS: **
 
 Results
 Live Application
@@ -6,7 +5,7 @@ Live Application
 The application is fully deployed and accessible at:
 https://syntheia-deploy.vercel.app/
 
-Key Outputs
+### Key Outputs
 
 **Plan Generation**
 
@@ -32,7 +31,7 @@ Key Outputs
  * Context-aware responses — when asked "explain this", the tutor knows the user's current topic and plan stage
  * Gemini model fallback chain handles rate limits gracefully without crashing the UI
 
-**Observations**
+### Observations
 
  * Removing the google-generativeai SDK (gRPC-heavy) in favour of direct REST calls via httpx reduced the Vercel serverless bundle from ~250MB (over the    Lambda limit) to ~30MB
  * Using localStorage as a local cache eliminates the perceived loading time — the plan renders instantly from cache while Supabase sync happens in the  background
