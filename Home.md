@@ -1,4 +1,4 @@
-                        SYNTHEIA - AI-Powered Learning Navigator
+                                                       SYNTHEIA - AI-Powered Learning Navigator
 
 
 --> TEAM:
@@ -68,10 +68,10 @@ Several platforms partially address this problem:
 
 | Platform | What it does | What it lacks |
 |----------|--------------|---------------|
-| **Coursera / Udemy** | Structured course with video content | No personalization; fixed curriculum |
-| **Roadmap.sh** | Visual topic roadmaps | No scheduling, tracking, or quizzes |
-| **LeetCode** | Practice problems | No structured learning path |
-| **ChatGPT / Gemini** | Can answer questions on any topic | No memory of user's progress or plan |
+| *Coursera / Udemy* | Structured course with video content | No personalization; fixed curriculum |
+| *Roadmap.sh* | Visual topic roadmaps | No scheduling, tracking, or quizzes |
+| *LeetCode* | Practice problems | No structured learning path |
+| *ChatGPT / Gemini* | Can answer questions on any topic | No memory of user's progress or plan |
 
 2.4 Limitations of Existing Systems
 
@@ -265,7 +265,7 @@ JSON — API request/response format; JSONB for plan storage in DB
 |----------------|---------|
 | Vercel | Hosts frontend (static CDN) and backend (Python serverless function) |
 | GitHub | Source control repository |
-| Vercel Serverless | Python backend runs as a single serverless function at `/api/*` |
+| Vercel Serverless | Python backend runs as a single serverless function at /api/* |
 | Git | Version control |
 | npm | Frontend package management |
 | pip | Python dependency management |
@@ -416,7 +416,7 @@ User answers → POST /quiz/submit
 
 --> IMPLEMENTATION:
 
-**Repository**
+*Repository*
 GitHub: https://github.com/Yash3464/Syntheia
 Live App: https://syntheia-deploy.vercel.app/
 
@@ -567,44 +567,44 @@ Required Environment Variables (Vercel)
 
 | Variable | Scope | Description |
 |----------|-------|-------------|
-| `SUPABASE_URL` | All | Supabase project URL |
-| `SUPABASE_ANON_KEY` | All | Public anon key |
-| `SUPABASE_SERVICE_ROLE_KEY` | All | Server-side admin key |
-| `VITE_SUPABASE_URL` | Production + Preview | Baked into frontend at build time |
-| `VITE_SUPABASE_ANON_KEY` | Production + Preview | Baked into frontend at build time |
-| `GEMINI_API_KEY` | All | Google AI API key |
+| SUPABASE_URL | All | Supabase project URL |
+| SUPABASE_ANON_KEY | All | Public anon key |
+| SUPABASE_SERVICE_ROLE_KEY | All | Server-side admin key |
+| VITE_SUPABASE_URL | Production + Preview | Baked into frontend at build time |
+| VITE_SUPABASE_ANON_KEY | Production + Preview | Baked into frontend at build time |
+| GEMINI_API_KEY | All | Google AI API key |
 
-**_Note:** VITE_ prefixed variables are baked into the frontend bundle at build time. They must be set in Vercel for both Production and Preview environments separately — they are not available at runtime._
+*_Note:* VITE_ prefixed variables are baked into the frontend bundle at build time. They must be set in Vercel for both Production and Preview environments separately — they are not available at runtime._
 
 Frontend Screen Map
 
 | Screen | File | Description |
 |--------|------|-------------|
-| Splash | `SplashScreen.jsx` | Loading screen with animated SYNTHEIA watermark |
-| Welcome | `WelcomeScreen.jsx` | Landing page with sign in / sign up options |
-| Auth | `AuthScreen.jsx` | Email/password login and signup form |
-| Onboarding | `OnboardingScreen.jsx` | Topic, level, and pace questionnaire |
-| Plan Preview | `PlanPreviewScreen.jsx` | Shows generated plan summary before confirming |
-| Dashboard | `DashboardScreen.jsx` | Main hub: today's task, streak, completion ring |
-| Calendar | `CalendarViewScreen.jsx` | Weekly grid calendar with day detail panel |
-| Progress | `ProgressScreen.jsx` | Completion percentage, milestones, streak tracking |
-| Reschedule | `RescheduleScreen.jsx` | Two-mode rescheduler UI |
+| Splash | SplashScreen.jsx | Loading screen with animated SYNTHEIA watermark |
+| Welcome | WelcomeScreen.jsx | Landing page with sign in / sign up options |
+| Auth | AuthScreen.jsx | Email/password login and signup form |
+| Onboarding | OnboardingScreen.jsx | Topic, level, and pace questionnaire |
+| Plan Preview | PlanPreviewScreen.jsx | Shows generated plan summary before confirming |
+| Dashboard | DashboardScreen.jsx | Main hub: today's task, streak, completion ring |
+| Calendar | CalendarViewScreen.jsx | Weekly grid calendar with day detail panel |
+| Progress | ProgressScreen.jsx | Completion percentage, milestones, streak tracking |
+| Reschedule | RescheduleScreen.jsx | Two-mode rescheduler UI |
 
 API Endpoints Reference
 Base URL: https://syntheia-deploy.vercel.app/api/v1
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| `GET` | `/quiz/questions` | Generate quiz MCQs. Query param: `topics=Variables,Loops` |
-| `POST` | `/quiz/submit` | Submit answers, receive score |
-| `POST` | `/chat/tutor` | Send message to AI tutor |
-| `POST` | `/learning-paths/` | Create a new learning plan |
-| `GET` | `/learning-paths/modules/available` | List available learning modules |
-| `GET` | `/learning-paths/{plan_id}` | Fetch a specific plan |
-| `GET` | `/learning-paths/user/{user_id}` | Fetch active plan for a user |
-| `POST` | `/learning-paths/{plan_id}/reschedule` | Reschedule plan |
-| `GET` | `/learning-paths/{plan_id}/progress` | Get progress summary |
-| `POST` | `/learning-paths/{plan_id}/days/{day_number}/complete` | Mark a day completed |
+| GET | /quiz/questions | Generate quiz MCQs. Query param: topics=Variables,Loops |
+| POST | /quiz/submit | Submit answers, receive score |
+| POST | /chat/tutor | Send message to AI tutor |
+| POST | /learning-paths/ | Create a new learning plan |
+| GET | /learning-paths/modules/available | List available learning modules |
+| GET | /learning-paths/{plan_id} | Fetch a specific plan |
+| GET | /learning-paths/user/{user_id} | Fetch active plan for a user |
+| POST | /learning-paths/{plan_id}/reschedule | Reschedule plan |
+| GET | /learning-paths/{plan_id}/progress | Get progress summary |
+| POST | /learning-paths/{plan_id}/days/{day_number}/complete | Mark a day completed |
 
 --> RESULTS: 
 
@@ -681,14 +681,14 @@ Challenges Faced During Development
 
 | # | Challenge | Root Cause | Solution Applied |
 |---|-----------|------------|------------------|
-| 1 | Vercel serverless Lambda bundle exceeded the 250 MB size limit | `google-generativeai` SDK includes gRPC and heavy C extensions | Removed the SDK entirely; switched to direct Gemini REST calls via `httpx` — reduced bundle to ~30 MB |
-| 2 | `ModuleNotFoundError` in serverless environment | Python serverless function couldn't locate `backend/` modules | Fixed `sys.path` in `api/index.py` to explicitly include both repo root and `backend/` directory |
-| 3 | `VITE_` environment variables not available at runtime | `VITE_` prefixed vars are baked into the frontend at build time, not injected at runtime | Set all `VITE_` variables in Vercel for both Production and Preview environments separately |
-| 4 | Calendar dates not shifting after Shift Forward reschedule | Calendar computes dates as `start_date + array_index`, not `day_number` | Fixed the rescheduler to physically insert buffer `DailyTask` objects into the array rather than only changing `day_number` values |
-| 5 | Missed days blocking all subsequent day unlocks | Lock logic treated `missed` like `pending`, stopping progression | Updated lock logic to treat `status=missed` as "passed" — only `pending` and `in_progress` statuses block the next day |
-| 6 | Pydantic v2 model mutation silently failing | Pydantic v2 models are immutable by default; direct field assignment has no effect | Replaced all direct field assignments with `.model_copy(update={...})` — the correct Pydantic v2 mutation pattern |
-| 7 | `total_days` not increasing after Requeue Missed | Same Pydantic v2 mutation issue — the plan object was not actually being updated | Resolved by applying the `model_copy` fix consistently across the rescheduler |
-| 8 | Gemini API 429 rate limit errors crashing the quiz | Free tier Gemini quota is low; rapid quiz attempts hit the limit | Implemented a model fallback chain: `gemini-1.5-flash-8b` → `gemini-1.5-flash` → `gemini-pro` with graceful error messaging |
+| 1 | Vercel serverless Lambda bundle exceeded the 250 MB size limit | google-generativeai SDK includes gRPC and heavy C extensions | Removed the SDK entirely; switched to direct Gemini REST calls via httpx — reduced bundle to ~30 MB |
+| 2 | ModuleNotFoundError in serverless environment | Python serverless function couldn't locate backend/ modules | Fixed sys.path in api/index.py to explicitly include both repo root and backend/ directory |
+| 3 | VITE_ environment variables not available at runtime | VITE_ prefixed vars are baked into the frontend at build time, not injected at runtime | Set all VITE_ variables in Vercel for both Production and Preview environments separately |
+| 4 | Calendar dates not shifting after Shift Forward reschedule | Calendar computes dates as start_date + array_index, not day_number | Fixed the rescheduler to physically insert buffer DailyTask objects into the array rather than only changing day_number values |
+| 5 | Missed days blocking all subsequent day unlocks | Lock logic treated missed like pending, stopping progression | Updated lock logic to treat status=missed as "passed" — only pending and in_progress statuses block the next day |
+| 6 | Pydantic v2 model mutation silently failing | Pydantic v2 models are immutable by default; direct field assignment has no effect | Replaced all direct field assignments with .model_copy(update={...}) — the correct Pydantic v2 mutation pattern |
+| 7 | total_days not increasing after Requeue Missed | Same Pydantic v2 mutation issue — the plan object was not actually being updated | Resolved by applying the model_copy fix consistently across the rescheduler |
+| 8 | Gemini API 429 rate limit errors crashing the quiz | Free tier Gemini quota is low; rapid quiz attempts hit the limit | Implemented a model fallback chain: gemini-1.5-flash-8b → gemini-1.5-flash → gemini-pro with graceful error messaging |
 
 Limitations of the Current System
 
