@@ -143,16 +143,16 @@ All data is persisted to Supabase (PostgreSQL) with a localStorage fallback for 
 
 4.1 Architecture Diagram
 
-┌──────────────────────────────────────────────────────────────┐
-│                        USER BROWSER                         │
-│ React SPA (Vite build - served from Vercel CDN)             │
-│                                                            │
-│ AppContext (Global State)                                  │
-│ ├── screen (current page)                                  │
-│ ├── user (Supabase auth user)                              │
-│ ├── activePlan (LearningPath object)                       │
-│ └── progress                                               │
-└──────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────┐
+│                        USER BROWSER                     │
+│ React SPA (Vite build - served from Vercel CDN)         │
+│                                                         │
+│ AppContext (Global State)                               │
+│ ├── screen (current page)                               │
+│ ├── user (Supabase auth user)                           │
+│ ├── activePlan (LearningPath object)                    │
+│ └── progress                                            │
+└─────────────────────────────────────────────────────────┘
                         │
                         │ HTTPS requests to /api/*
                         ▼
