@@ -129,7 +129,7 @@ Syntheia's quiz-gating model (requiring a passing quiz before marking a day comp
 
 ---
 
-## Summary
+### Summary
 
 The literature consistently shows that effective AI-powered learning platforms need three things that traditional platforms lack: *personalized pacing, **comprehension verification* (not just content completion), and *learner agency* in managing their own schedule. Syntheia directly addresses all three — deterministic plan generation tailored to level and pace, quiz-gating before day completion, and a flexible rescheduler that keeps the learner in control.
 
