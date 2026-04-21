@@ -1,4 +1,5 @@
 #                                                       SYNTHEIA - AI-Powered Learning Navigator
+##                                                      AI · Full-Stack Web Development · EdTech   
 
 
 **TEAM**
