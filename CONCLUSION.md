@@ -5,7 +5,7 @@ Syntheia is a full-stack AI-powered learning platform built to solve a specific,
 
 The system generates a personalized day-by-day Python learning plan deterministically (fast, consistent, and token-free), tracks progress through a visual weekly calendar, gates completion behind AI-generated quizzes, and provides a context-aware AI tutor at all times. When life gets in the way, the Smart Reschedule feature ensures no content is ever lost — learners can always catch up.
 
-The application is fully deployed at https://syntheia-deploy.vercel.app/ as a flat monorepo on Vercel, with a React + Vite frontend, a FastAPI Python serverless backend, Supabase for authentication and cloud storage, and Google Gemini for AI features.
+The application is fully deployed at https://syntheia-deploy.vercel.app/ as a flat monorepo on Vercel, with a React + Vite frontend, a FastAPI Python serverless backend, Supabase for authentication and cloud storage, and Groq for AI features.
 
 **Key Learnings**
 
