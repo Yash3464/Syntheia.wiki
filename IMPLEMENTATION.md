@@ -36,40 +36,9 @@ npm run backend
 
 **Code Structure**
 
-/ (repo root - flat monorepo)
-├── src/                           ← React frontend source
-│   ├── components/               ← Reusable UI components
-│   │   (QuizModal, AiAssistant, etc.)
-│   ├── screens/                  ← Page-level screen components
-│   ├── context/                  ← AppContext (global state)
-│   └── main.jsx                  ← App entry point
-│
-├── index.html                    ← Vite entry HTML
-├── vite.config.js                ← Build config → outputs to /dist
-│
-├── dist/
-│
-├── api/
-│   └── index.py                  ← Vercel serverless Python entry point
-│
-├── backend/
-│   └── app/
-│       ├── core/
-│       │   ├── planner.py        ← Deterministic plan generation
-│       │   ├── modules.py        ← Topic curriculum definitions
-│       │   └── rescheduler.py    ← Shift Forward + Requeue missed logic
-│       │
-│       ├── api/
-│       │   └── endpoints/
-│       │       ├── quiz.py       ← Quiz generation + submission
-│       │       ├── chat.py       ← AI tutor endpoint
-│       │       └── learning_paths.py ← Plan CRUD
-│       │
-│       └── models/
-│           └── learning_path.py ← Pydantic models
-│
-├── requirements.txt              ← Python dependencies (used by Vercel runtime)
-└── vercel.json                   ← Routing config
+<img width="534" height="572" alt="image" src="https://github.com/user-attachments/assets/10dbc49d-9853-4ffc-9b75-bb62de6b6e77" />
+
+
 
 Vercel Routing Configuration
 
