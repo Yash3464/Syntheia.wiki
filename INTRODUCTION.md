@@ -23,7 +23,7 @@ Several platforms partially address this problem:
 | **Coursera / Udemy** | Structured course with video content | No personalization; fixed curriculum |
 | **Roadmap.sh** | Visual topic roadmaps | No scheduling, tracking, or quizzes |
 | **LeetCode** | Practice problems | No structured learning path |
-| **ChatGPT / Gemini** | Can answer questions on any topic | No memory of user's progress or plan |
+| **ChatGPT / Groq** | Can answer questions on any topic | No memory of user's progress or plan |
 
 ### 2.4 Limitations of Existing Systems
 
