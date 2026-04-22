@@ -18,8 +18,8 @@ Each module would follow the same level × pace curriculum system already in pla
  * Export a user's completed learning plan and quiz scores as a PDF certificate or progress report — useful for portfolio building or sharing with employers.
   Dark / Light Mode Toggle
  * A theme toggle for user preference, with system-default detection.
-  Gemini Billing Integration
- * Enable paid Gemini API access to remove free-tier quota restrictions, ensuring the AI Tutor and quiz features are always available without rate limit degradation.
+  Groq Billing Integration
+ * Enable paid Groq API access to remove free-tier quota restrictions, ensuring the AI Tutor and quiz features are always available without rate limit degradation.
   AI-Generated Plan (vs Deterministic)
  * Optionally use groq to generate a fully custom curriculum from any free-text learning goal (e.g., "I want to build a REST API in 2 weeks"), not just pre-defined modules.
 
