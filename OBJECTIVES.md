@@ -17,7 +17,7 @@ IN SCOPE:
 2. Onboarding flow to capture topic, level, and pace
 3. Plan generation for the Python learning module (beginner → intermediate → advanced)
 4. Day-by-day calendar view with detail panel
-5. Quiz generation and submission via Google Gemini API
+5. Quiz generation and submission via Groq API
 6. Two-mode rescheduler (Shift Forward + Requeue Missed)
 7. AI tutor chat with plan-aware system prompt
 8. Progress screen with completion metrics and streak tracking
