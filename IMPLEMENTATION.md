@@ -26,7 +26,7 @@ VITE_SUPABASE_ANON_KEY=...
 GEMINI_API_KEY=...
 
 # 5. Set up the database (run in Supabase SQL editor)
-# Paste contents of: database/schema.sql
+Paste contents of: database/schema.sql
 
 # 6. Run frontend (http://localhost:5173)
 npm run dev
