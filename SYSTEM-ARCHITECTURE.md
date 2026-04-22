@@ -25,7 +25,7 @@ The backend exposes a versioned REST API (/api/v1/). Its three main responsibili
 
 1. User opens a day in the Calendar → clicks "Complete Module"
 2. QuizModal opens — frontend calls GET /api/v1/quiz/questions?topics=...
-3. Gemini generates 3 MCQ questions for the day's topics
+3. Groq generates 3 MCQ questions for the day's topics
 4. User answers → POST /api/v1/quiz/submit → score returned
 5. If pass: POST /api/v1/learning-paths/{plan_id}/days/{day}/complete
 6. Backend marks day completed → updates Supabase → returns updated plan
