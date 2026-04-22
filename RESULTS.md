@@ -16,7 +16,7 @@ https://syntheia-deploy.vercel.app/
 
 **Quiz System**
 
-* Gemini generates 3 MCQ questions per day completion, specific to that day's exact topics
+* Groq generates 3 MCQ questions per day completion, specific to that day's exact topics
 * Questions are contextually accurate — quiz for "Variables & Data Types" is distinct from "Recursion & Decorators"
 * Pass/fail feedback is immediate
 
@@ -29,7 +29,7 @@ https://syntheia-deploy.vercel.app/
 **AI Tutor**
 
  * Context-aware responses — when asked "explain this", the tutor knows the user's current topic and plan stage
- * Gemini model fallback chain handles rate limits gracefully without crashing the UI
+ * Groq model fallback chain handles rate limits gracefully without crashing the UI
 
 ### Observations
 
@@ -43,7 +43,7 @@ https://syntheia-deploy.vercel.app/
 | Operation | Result |
 |----------|--------|
 | Plan generation (API response) | < 3 seconds |
-| Quiz question generation (Gemini) | 2–5 seconds |
+| Quiz question generation (Groq) | 2–5 seconds |
 | AI Tutor response | 2–6 seconds |
 | Serverless bundle size | ~30 MB (well within 250 MB Vercel limit) |
 | Plan load from localStorage | Instant (0 ms perceived latency) |
