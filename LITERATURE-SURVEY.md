@@ -120,7 +120,7 @@ Syntheia's quiz-gating model (requiring a passing quiz before marking a day comp
 | Visual progress calendar | ✅ Weekly grid | ❌ Progress bar only | ✅ Partial | ❌ None | ❌ None |
 | Quiz-gated day completion | ✅ Required to advance | ✅ Graded assignments | ✅ Exercises | ❌ None | ❌ None |
 | Smart rescheduling | ✅ Shift + Requeue | ❌ | ❌ | ❌ | ❌ |
-| AI tutor (context-aware) | ✅ Plan-aware Gemini | ❌ | ✅ Khanmigo (GPT-4) | ❌ | ✅ No plan context |
+| AI tutor (context-aware) | ✅ Plan-aware Groq | ❌ | ✅ Khanmigo (GPT-4) | ❌ | ✅ No plan context |
 | Offline / local fallback | ✅ localStorage cache | ❌ | ❌ | ❌ | ❌ |
 | Customizable pace | ✅ Slow / Medium / Fast | ❌ | ❌ | ❌ | ❌ |
 | Single integrated platform | ✅ Plan + Track + Quiz + Tutor | ❌ Content only | ✅ Partial | ❌ Roadmap only | ❌ Chat only |
