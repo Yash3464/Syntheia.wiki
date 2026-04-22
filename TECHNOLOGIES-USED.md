@@ -40,7 +40,7 @@ JSON — API request/response format; JSONB for plan storage in DB
 
 | Technology | Purpose |
 |------------|---------|
-| Google Gemini API | Generates MCQ quiz questions per topic; powers AI tutor chat |
+| Groq API | Generates MCQ quiz questions per topic; powers AI tutor chat |
 | REST via httpx | Direct Gemini REST calls — no heavy SDK, keeps serverless bundle small |
 | gemini-1.5-flash-8b | Primary model (high quota, fast response) |
 | Fallback Chain | gemini-1.5-flash-8b → gemini-1.5-flash → gemini-pro on 429 rate-limit errors |
